@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#103e3c" />
+    <title>LogiTrack | Hong Kong shipments</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="mast">
+        <strong><i aria-hidden="true">◈</i> LogiTrack</strong
+        ><span>Hong Kong <b> / </b> Group 1</span>
+      </div>
+    </header>
+    <main>
+      <div class="top">
+        <div>
+          <small id="mode">WORKSPACE</small>
+          <h1 id="title">Shipment tracking</h1>
+        </div>
+        <div id="identity"></div>
+      </div>
+      <form id="lookupForm" class="lookup">
+        <label for="lookup">Track a shipment</label>
+        <div>
+          <input
+            id="lookup"
+            required
+            placeholder="Enter tracking number"
+            autocomplete="off"
+          /><button>Track parcel</button>
+        </div>
+      </form>
+      <div id="notice" role="status"></div>
+      <div id="details" hidden></div>
+      <div id="workspace">
+        <div id="guide"></div>
+        <div id="forms"></div>
+        <div id="tools"></div>
+        <div id="orders"></div>
+      </div>
+    </main>
+    <dialog id="sign" aria-labelledby="signTitle">
+      <h2 id="signTitle">Recipient signature</h2>
+      <p>Sign inside the box to confirm receipt.</p>
+      <canvas
+        id="pad"
+        width="520"
+        height="170"
+        aria-label="Signature pad"
+      ></canvas>
+      <p role="alert" id="signError"></p>
+      <footer>
+        <button id="close">Close</button><button id="clear">Clear</button
+        ><button id="confirm" class="primary" disabled>Confirm delivery</button>
+      </footer>
+    </dialog>
+    <script type="module" src="ui.js"></script>
+  </body>
+</html>

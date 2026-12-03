@@ -1,0 +1,18 @@
+{
+  "name": "logitrack-group1",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pngjs": "^7.0.0",
+    "sql.js": "1.13.0"
+  }
+}
